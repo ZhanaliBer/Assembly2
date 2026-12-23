@@ -1,0 +1,10 @@
+*.obj
+*.o
+*.exe
+*.pdb
+*.lst
+*.log
+*.asm~
+build/
+.vscode/
+Thumbs.db
